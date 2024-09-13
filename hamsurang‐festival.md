@@ -30,22 +30,24 @@
 ## 지난 함수랑학예회 갤러리
 
 <img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
-<img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
-<img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
-<img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
-<img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
-<img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
-<img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
-<img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
+<img src="https://github.com/user-attachments/assets/e8a02eb3-ef8e-4666-ad00-345bb929074c" width="500" />
+<img src="https://github.com/user-attachments/assets/027d1eee-aced-4716-b657-cdd27c8e133e" width="500" />
+<img src="https://github.com/user-attachments/assets/497e6d8d-f7de-45e7-9409-72d77a9a1e57" width="500" />
+<img src="https://github.com/user-attachments/assets/64afbd8c-1231-4bc9-b999-c9b42e6b5648" width="500" />
+<img src="https://github.com/user-attachments/assets/ce2d6ec0-9d88-4baf-9b8d-157bce207527" width="500" />
+<img src="https://github.com/user-attachments/assets/9be74916-48f5-4845-a27a-710a340b91a3" width="500" />
+<img src="https://github.com/user-attachments/assets/5796b633-4624-46aa-9586-b3086441026d" width="500" />
+<img src="" width="500" />
+<img src="" width="500" />
 
-![IMG_2390 1](https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c)
-![IMG_1688](https://github.com/user-attachments/assets/e8a02eb3-ef8e-4666-ad00-345bb929074c)
-![IMG_1696](https://github.com/user-attachments/assets/027d1eee-aced-4716-b657-cdd27c8e133e)
-![IMG_1697](https://github.com/user-attachments/assets/497e6d8d-f7de-45e7-9409-72d77a9a1e57)
-![IMG_1700](https://github.com/user-attachments/assets/64afbd8c-1231-4bc9-b999-c9b42e6b5648)
-![IMG_1701](https://github.com/user-attachments/assets/ce2d6ec0-9d88-4baf-9b8d-157bce207527)
-![IMG_1703](https://github.com/user-attachments/assets/9be74916-48f5-4845-a27a-710a340b91a3)
-![IMG_1706](https://github.com/user-attachments/assets/5796b633-4624-46aa-9586-b3086441026d)
+
+![IMG_1688]()
+![IMG_1696]()
+![IMG_1697]()
+![IMG_1700]()
+![IMG_1701]()
+![IMG_1703]()
+![IMG_1706]()
 ![IMG_1707](https://github.com/user-attachments/assets/817e321e-8512-48f0-9ddf-e5405d1eef20)
 ![IMG_1711](https://github.com/user-attachments/assets/2fe4db03-b590-4bac-94c2-c34e9c2f5638)
 ![IMG_3743](https://github.com/user-attachments/assets/fcdf725d-e753-4e61-aa77-961224ecdb38)
