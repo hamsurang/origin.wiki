@@ -30,6 +30,8 @@
 ## 지난 함수랑학예회 갤러리
 
 <img src="https://github.com/user-attachments/assets/cd23ae19-ca6e-4054-bb11-83571aa67a5c" width="500" />
+<img src="https://github.com/user-attachments/assets/fcdf725d-e753-4e61-aa77-961224ecdb38" width="500" />
+<img src="https://github.com/user-attachments/assets/3fd41885-3f05-4b3d-b6e3-c997cf8ba6bc" width="500" />
 <img src="https://github.com/user-attachments/assets/e8a02eb3-ef8e-4666-ad00-345bb929074c" width="500" />
 <img src="https://github.com/user-attachments/assets/027d1eee-aced-4716-b657-cdd27c8e133e" width="500" />
 <img src="https://github.com/user-attachments/assets/497e6d8d-f7de-45e7-9409-72d77a9a1e57" width="500" />
@@ -39,6 +41,4 @@
 <img src="https://github.com/user-attachments/assets/5796b633-4624-46aa-9586-b3086441026d" width="500" />
 <img src="https://github.com/user-attachments/assets/817e321e-8512-48f0-9ddf-e5405d1eef20" width="500" />
 <img src="https://github.com/user-attachments/assets/2fe4db03-b590-4bac-94c2-c34e9c2f5638" width="500" />
-<img src="https://github.com/user-attachments/assets/fcdf725d-e753-4e61-aa77-961224ecdb38" width="500" />
-<img src="https://github.com/user-attachments/assets/3fd41885-3f05-4b3d-b6e3-c997cf8ba6bc" width="500" />
 <img src="https://github.com/user-attachments/assets/982a967e-3bbd-4804-bcc8-d9d267cce9a3" width="500" />
