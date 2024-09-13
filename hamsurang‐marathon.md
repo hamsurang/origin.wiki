@@ -52,17 +52,15 @@ FE 개발자분들끼리 진행할 수 있도록 최대한 가벼운 기획을 �
 
 ## 지난 마라톤 갤러리
 
-<div style="display: flex;">
+
   <img src="https://github.com/user-attachments/assets/91c335ef-8c49-4eda-90f3-171255dbe676" width="500" />
   <img src="https://github.com/user-attachments/assets/aebc7818-fcc5-43dc-a9f5-c7d743db9162" width="500" />
-</div>
 
-<div style="display: flex;">
+
+
   <img src="https://github.com/user-attachments/assets/b14af5ef-1e05-4861-84d1-10be7b43a222" width="500" />
   <img src="https://github.com/user-attachments/assets/4761cdde-befe-47df-b7b7-a0c1c5a6ef18" width="500" />
-</div>
 
-<div style="display: flex;">
+
   <img src="https://github.com/user-attachments/assets/6e479988-f983-4f5d-9981-0ad442b5adab" width="500" />
   <img src="https://github.com/user-attachments/assets/58a63ead-5ff3-44a9-b890-1864f97652fa" width="500" />
-</div>
